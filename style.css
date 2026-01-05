@@ -1,0 +1,52 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #87CEEB;
+}
+
+h1 {
+    color: #333;
+}
+
+.info {
+    margin: 10px;
+    font-size: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.hole {
+    width: 100px;
+    height: 100px;
+    background: #654321;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.hole:hover {
+    background: #7a5230;
+}
+
+.mole {
+    background: #8B4513 url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="%23A0522D"/><circle cx="35" cy="40" r="8" fill="black"/><circle cx="65" cy="40" r="8" fill="black"/><ellipse cx="50" cy="60" rx="12" ry="8" fill="%23D2691E"/></svg>') center/80% no-repeat;
+}
+
+#startBtn {
+    padding: 10px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#startBtn:hover {
+    background: #45a049;
+}
